@@ -1,0 +1,12 @@
+.DS_Store
+target/
+*.class
+
+# Local editor and temporary files
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local packet captures may contain hostnames and private IP addresses
+/logs/packets-*.csv
