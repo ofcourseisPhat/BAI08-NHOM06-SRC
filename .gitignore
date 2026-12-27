@@ -8,5 +8,3 @@ target/
 *.swp
 *~
 
-# Local packet captures may contain hostnames and private IP addresses
-/logs/packets-*.csv
